@@ -8,7 +8,7 @@
 
 | | 프로젝트 | 소개 |
 |---|---|---|
-| <img src="assets/check-again-icon.png" width="48"> | **[Check Again](https://github.com/skyun-ui/check-again)** | 마지막으로 한 때부터 다시 세서 알려 주는 할 일 앱 (iOS · 출시 준비 중) |
+| <img src="assets/check-again-icon.png" width="48"> | **[Check Again](https://github.com/skyun-ui/check-again)** | 마지막으로 한 때부터 다시 세서 알려 주는 할 일 앱 (iOS · 심사 중) |
 | <img src="assets/sure-alarm-icon.png" width="48"> | **[확실한 알람](https://skyun-ui.github.io/skyun-ui/apps/surealarm/support.html)** | 알람을 끄고 3분 뒤 '일어났어요'를 확인하고, 안 누르면 다시 울리는 알람 앱 (iOS · 심사 중) |
 
 ### 주로 쓰는 기술
